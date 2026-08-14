@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oh, My Head</title>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #070A12; --surf: #0D1220; --line: #1B2334;
+    --ink: #DCE3F2; --ink2: #94A1BE; --fog: #66738D; --brand: #8FA6DE;
+  }
+  body { margin: 0; background: var(--bg); color: var(--ink2);
+         font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         -webkit-font-smoothing: antialiased;
+         min-height: 100vh; display: flex; align-items: center; }
+  main { max-width: 560px; margin: 0 auto; padding: 48px 20px; width: 100%; }
+  h1 { color: var(--ink); font-size: 30px; letter-spacing: 0.02em;
+       margin: 0 0 10px; text-transform: uppercase; }
+  .lede { font-size: 17px; margin: 0 0 32px; }
+  .row { display: flex; flex-direction: column; gap: 10px; }
+  a.card { display: block; text-decoration: none; background: var(--surf);
+           border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+  a.card:hover, a.card:focus-visible { border-color: var(--brand); outline: none; }
+  a.card b { color: var(--ink); font-size: 17px; font-weight: 600; display: block; }
+  a.card span { color: var(--fog); font-size: 14px; }
+  .foot { color: var(--fog); font-size: 14px; margin: 32px 0 0; }
+  .foot a { color: var(--brand); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Oh, My Head</h1>
+  <p class="lede">Дневник головной боли для iPhone. Записи остаются на телефоне.<br>
+    <span style="color:var(--fog)">A headache diary for iPhone. Your records stay on your phone.</span></p>
+
+  <div class="row">
+    <a class="card" href="support.html">
+      <b>Поддержка · Support</b>
+      <span>Частые вопросы и как со мной связаться</span>
+    </a>
+    <a class="card" href="privacy.html">
+      <b>Политика конфиденциальности · Privacy</b>
+      <span>Какие данные вводятся и почему они не покидают устройство</span>
+    </a>
+  </div>
+
+  <p class="foot"><a href="mailto:ohmyhead.info@gmail.com">ohmyhead.info@gmail.com</a>
+    · <a href="https://t.me/ohohmyhead">Telegram</a></p>
+</main>
+</body>
+</html>

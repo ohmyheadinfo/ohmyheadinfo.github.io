@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oh, My Head — Поддержка / Support</title>
+<style>
+  /* Тёмная тема одна, светлой нет — как и в самом приложении. Это не упущение:
+     приложение открывают при светобоязни, и обе его страницы держат тот же тон. */
+  :root {
+    color-scheme: dark;
+    --bg:    #070A12;
+    --surf:  #0D1220;
+    --line:  #1B2334;
+    --ink:   #DCE3F2;
+    --ink2:  #94A1BE;
+    --fog:   #66738D;
+    --brand: #8FA6DE;
+  }
+  body { margin: 0; background: var(--bg); color: var(--ink2);
+         font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         -webkit-font-smoothing: antialiased; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 90px; }
+
+  .brand { font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase;
+           color: var(--brand); margin: 0 0 22px; }
+
+  nav { display: flex; gap: 8px; margin: 0 0 34px; }
+  nav a { color: var(--brand); text-decoration: none; border: 1px solid var(--line);
+          border-radius: 999px; padding: 8px 16px; font-size: 14px; }
+  nav a.on { background: var(--brand); color: var(--bg); border-color: var(--brand); }
+  nav a:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+  h1 { color: var(--ink); font-size: 28px; line-height: 1.2; margin: 0 0 10px;
+       text-wrap: balance; }
+  .lede { font-size: 17px; margin: 0 0 34px; color: var(--ink2); }
+  h2 { color: var(--ink); font-size: 15px; margin: 34px 0 14px;
+       letter-spacing: 0.08em; text-transform: uppercase; }
+  h3 { color: var(--ink); font-size: 17px; margin: 0 0 6px; font-weight: 600; }
+  p { margin: 0 0 12px; }
+
+  /* Карточка вопроса. Вопрос и ответ идут одним блоком, а не списком:
+     сюда приходят с конкретной бедой и читают один блок, а не всё подряд. */
+  .qa { border-top: 1px solid var(--line); padding: 18px 0; }
+  .qa p:last-child { margin-bottom: 0; }
+
+  .card { background: var(--surf); border: 1px solid var(--line);
+          border-radius: 14px; padding: 20px; margin: 0 0 14px; }
+  .card p:last-child { margin-bottom: 0; }
+
+  a.link { color: var(--brand); }
+  strong { color: var(--ink); font-weight: 600; }
+  .note { color: var(--fog); font-size: 14px; }
+
+  section { display: none; }
+  section.on { display: block; }
+
+  @media (max-width: 480px) {
+    main { padding: 28px 16px 64px; }
+    h1 { font-size: 23px; }
+    .lede { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="brand">Oh, My Head</p>
+
+  <nav>
+    <a href="#ru" class="on">Русский</a>
+    <a href="#en">English</a>
+  </nav>
+
+  <section id="ru" class="on">
+    <h1>Поддержка</h1>
+    <p class="lede">Приложение делает один человек. Напишите — отвечу сам.</p>
+
+    <div class="card">
+      <h3>Почта</h3>
+      <p><a class="link" href="mailto:ohmyhead.info@gmail.com">ohmyhead.info@gmail.com</a></p>
+      <p class="note">Отвечаю обычно в течение двух-трёх дней. Если пишете об ошибке —
+        назовите модель телефона и версию iOS, так быстрее.</p>
+    </div>
+
+    <div class="card">
+      <h3>Канал в Telegram</h3>
+      <p><a class="link" href="https://t.me/ohohmyhead">t.me/ohohmyhead</a></p>
+      <p class="note">Что нового в приложении и материалы о головной боли.</p>
+    </div>
+
+    <h2>Частые вопросы</h2>
+
+    <div class="qa">
+      <h3>Где хранятся мои записи?</h3>
+      <p>На вашем телефоне, и только там. У приложения нет сервера, нет аккаунта
+        и нет аналитики — отправлять записи некуда даже технически. Это осознанное
+        решение: дневник головной боли — медицинские данные.</p>
+    </div>
+
+    <div class="qa">
+      <h3>Как перенести данные на новый телефон?</h3>
+      <p>Профиль → <strong>Сохранить копию</strong>. Получится один файл со всеми
+        записями, анкетой, планом лечения и документами. Положите его в «Файлы»
+        или в iCloud Drive, а на новом телефоне — <strong>Восстановить из копии</strong>.</p>
+      <p>Данные попадут и в обычную резервную копию iPhone, если она у вас включена.
+        Но своя копия надёжнее: она не зависит от того, хватило ли места в iCloud.</p>
+    </div>
+
+    <div class="qa">
+      <h3>Зачем приложение просит доступ к движению?</h3>
+      <p>Чтобы прочитать <strong>барометр</strong> — датчик давления, который стоит
+        в каждом iPhone начиная с шестого. Он меряет воздух вокруг телефона, поэтому
+        работает без интернета и без геолокации.</p>
+      <p>Показание записывается рядом с вашей записью, чтобы в отчёте врачу было
+        видно погоду рядом с приступами. Если откажете в доступе — всё остальное
+        работает как обычно, просто в графе давления будет прочерк.</p>
+    </div>
+
+    <div class="qa">
+      <h3>Почему приложение не говорит, отчего у меня болит?</h3>
+      <p>Потому что оно этого не знает — и никто по одним записям не знает.
+        Приложение считает то, что вы записали, и на этом останавливается:
+        сколько дней болело, когда чаще начиналось, сколько дней принимались
+        обезболивающие. Ни диагнозов, ни триггеров, ни прогнозов.</p>
+      <p>Выводы делает врач, глядя на ваш отчёт. Дневник даёт ему то, чего
+        не даст память, — точные числа за месяцы.</p>
+    </div>
+
+    <div class="qa">
+      <h3>Как удалить все данные?</h3>
+      <p>Профиль → <strong>Удалить все данные</strong>. Стирает записи, анкету,
+        план лечения, документы и фотографию — без следа и без возможности вернуть.
+        Удаление самого приложения делает то же самое.</p>
+    </div>
+
+    <div class="qa">
+      <h3>Уведомление показывает, чем я лечусь?</h3>
+      <p>Нет. В тексте нет ни диагноза, ни названия препарата, ни слова «боль» —
+        уведомление видно на заблокированном экране, и посторонним там читать нечего.</p>
+    </div>
+
+    <div class="qa">
+      <h3>Приложение заменяет врача?</h3>
+      <p>Нет. Это дневник самонаблюдения, а не медицинское изделие. Оно не ставит
+        диагноз, не толкует симптомы и не назначает лечение. Если голова болит
+        часто, сильно или по-новому — идите к неврологу.</p>
+    </div>
+
+    <h2>Ещё</h2>
+    <p><a class="link" href="https://claude.ai/code/artifact/eea27d86-93ad-4b7e-a9a2-eae1973407cb">Политика конфиденциальности</a></p>
+  </section>
+
+  <section id="en">
+    <h1>Support</h1>
+    <p class="lede">One person makes this app. Write, and you'll hear back from me.</p>
+
+    <div class="card">
+      <h3>Email</h3>
+      <p><a class="link" href="mailto:ohmyhead.info@gmail.com">ohmyhead.info@gmail.com</a></p>
+      <p class="note">I usually reply within two or three days. If you're reporting
+        a bug, name your iPhone model and iOS version — it saves a round trip.</p>
+    </div>
+
+    <div class="card">
+      <h3>Telegram channel</h3>
+      <p><a class="link" href="https://t.me/ohohmyhead">t.me/ohohmyhead</a></p>
+      <p class="note">What's new in the app, and reading about headaches.</p>
+    </div>
+
+    <h2>Common questions</h2>
+
+    <div class="qa">
+      <h3>Where are my records kept?</h3>
+      <p>On your phone, and nowhere else. The app has no server, no account and no
+        analytics — there is technically nowhere to send them. That was a deliberate
+        choice: a headache diary is health data.</p>
+    </div>
+
+    <div class="qa">
+      <h3>How do I move my data to a new phone?</h3>
+      <p>Profile → <strong>Save a copy</strong>. You get a single file with all your
+        records, questionnaire, treatment plan and documents. Put it in Files or
+        iCloud Drive, then on the new phone use <strong>Restore from a copy</strong>.</p>
+      <p>Your data also travels in the normal iPhone backup, if you have one switched
+        on. But your own copy is safer: it doesn't depend on whether iCloud had room.</p>
+    </div>
+
+    <div class="qa">
+      <h3>Why does the app ask for motion access?</h3>
+      <p>To read the <strong>barometer</strong> — the pressure sensor built into every
+        iPhone since the 6. It measures the air around the phone, so it works with no
+        internet and no location.</p>
+      <p>The reading is stored next to your record so that the weather sits beside your
+        attacks in the report for your doctor. Refuse the permission and everything else
+        works as usual — the pressure column simply stays empty.</p>
+    </div>
+
+    <div class="qa">
+      <h3>Why won't the app tell me what causes my headaches?</h3>
+      <p>Because it doesn't know — and nobody knows from records alone. The app counts
+        what you entered and stops there: how many days it hurt, when attacks more often
+        began, how many days you took a painkiller. No diagnoses, no triggers,
+        no forecasts.</p>
+      <p>The conclusions belong to a doctor reading your report. The diary gives them
+        what memory cannot — exact numbers over months.</p>
+    </div>
+
+    <div class="qa">
+      <h3>How do I delete everything?</h3>
+      <p>Profile → <strong>Delete everything</strong>. It erases records, questionnaire,
+        treatment plan, documents and photo — with no trace and no way back. Deleting
+        the app itself does the same.</p>
+    </div>
+
+    <div class="qa">
+      <h3>Do notifications reveal what I'm treating?</h3>
+      <p>No. Their text names no diagnosis, no medicine and never says «pain» — a
+        notification shows on the lock screen, and there is nothing there for anyone
+        else to read.</p>
+    </div>
+
+    <div class="qa">
+      <h3>Does this replace a doctor?</h3>
+      <p>No. It is a self-observation diary, not a medical device. It does not diagnose,
+        does not interpret symptoms and prescribes nothing. If your head hurts often,
+        badly, or in a new way — see a neurologist.</p>
+    </div>
+
+    <h2>Also</h2>
+    <p><a class="link" href="https://claude.ai/code/artifact/eea27d86-93ad-4b7e-a9a2-eae1973407cb">Privacy policy</a></p>
+  </section>
+</main>
+
+<script>
+  // Переключение языка без перезагрузки: страницу открывают с телефона,
+  // часто во время приступа, и лишний запрос по плохой связи здесь ни к чему.
+  const show = () => {
+    const en = location.hash === '#en';
+    document.getElementById('ru').className = en ? '' : 'on';
+    document.getElementById('en').className = en ? 'on' : '';
+    document.querySelectorAll('nav a').forEach((a, i) =>
+      a.className = (i === (en ? 1 : 0)) ? 'on' : '');
+    document.documentElement.lang = en ? 'en' : 'ru';
+  };
+  addEventListener('hashchange', show); show();
+</script>
+
+</body>
+</html>
