@@ -1,52 +1,39 @@
 <!doctype html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Oh, My Head</title>
-<style>
-  :root {
-    color-scheme: dark;
-    --bg: #070A12; --surf: #0D1220; --line: #1B2334;
-    --ink: #DCE3F2; --ink2: #94A1BE; --fog: #66738D; --brand: #8FA6DE;
-  }
-  body { margin: 0; background: var(--bg); color: var(--ink2);
-         font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-         -webkit-font-smoothing: antialiased;
-         min-height: 100vh; display: flex; align-items: center; }
-  main { max-width: 560px; margin: 0 auto; padding: 48px 20px; width: 100%; }
-  h1 { color: var(--ink); font-size: 30px; letter-spacing: 0.02em;
-       margin: 0 0 10px; text-transform: uppercase; }
-  .lede { font-size: 17px; margin: 0 0 32px; }
-  .row { display: flex; flex-direction: column; gap: 10px; }
-  a.card { display: block; text-decoration: none; background: var(--surf);
-           border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
-  a.card:hover, a.card:focus-visible { border-color: var(--brand); outline: none; }
-  a.card b { color: var(--ink); font-size: 17px; font-weight: 600; display: block; }
-  a.card span { color: var(--fog); font-size: 14px; }
-  .foot { color: var(--fog); font-size: 14px; margin: 32px 0 0; }
-  .foot a { color: var(--brand); }
-</style>
-</head>
-<body>
-<main>
-  <h1>Oh, My Head</h1>
-  <p class="lede">Дневник головной боли для iPhone. Записи остаются на телефоне.<br>
-    <span style="color:var(--fog)">A headache diary for iPhone. Your records stay on your phone.</span></p>
-
-  <div class="row">
-    <a class="card" href="support.html">
-      <b>Поддержка · Support</b>
-      <span>Частые вопросы и как со мной связаться</span>
-    </a>
-    <a class="card" href="privacy.html">
-      <b>Политика конфиденциальности · Privacy</b>
-      <span>Какие данные вводятся и почему они не покидают устройство</span>
-    </a>
-  </div>
-
-  <p class="foot"><a href="mailto:team@fnmo.ai">team@fnmo.ai</a>
-    · <a href="https://t.me/ohohmyhead">Telegram</a></p>
-</main>
-</body>
-</html>
+<html lang="en" data-lang="en" data-all="en ru" data-en="Oh, My Head: AI for Migraine" data-ru="Oh, My Head: ИИ при мигрени">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oh, My Head: AI for Migraine</title><style>:root{color-scheme:dark}*{box-sizing:border-box}
+body{margin:0;background:#0b0d11;color:#b4bac5;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:680px;margin:0 auto;padding:28px 20px 88px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:52px}
+header a{color:#f1f2f5;text-decoration:none;font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:4px;background:#171a21;border-radius:999px;padding:4px}
+nav a{color:#b4bac5;font-weight:500;font-size:15px;padding:8px 14px;border-radius:999px}nav a.on{background:#2b303a;color:#f1f2f5}
+h1{color:#f1f2f5;font-size:clamp(30px,7vw,42px);line-height:1.12;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+h2{color:#f1f2f5;font-size:21px;line-height:1.3;margin:44px 0 10px}
+p{margin:0 0 14px}.note{color:#8e95a3}.lede{font-size:20px;line-height:1.5}
+main p a{color:#e2b866;text-underline-offset:3px}strong{color:#f1f2f5;font-weight:600}
+.go{display:inline-block;margin:14px 0 6px;background:#dfe4f1;color:#0b0d11!important;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:999px}
+a:focus-visible{outline:2px solid #e2b866;outline-offset:3px}
+[lang][data-l]{display:none}html[data-lang=en] [data-l=en],html[data-lang=ru] [data-l=ru],html[data-lang=de] [data-l=de],html[data-lang=fr] [data-l=fr],html[data-lang=es] [data-l=es]{display:block}</style></head>
+<body><main>
+<header><a data-in="index.html" href="index.html">Oh, My Head</a><nav aria-label="Language"><a href="#en" lang="en">English</a><a href="#ru" lang="ru">Русский</a></nav></header>
+<article data-l="en" lang="en">
+<h1>An AI helper for migraine and headache</h1>
+<p class="lede">Tell Aura what hurts. She remembers your attacks, explains your MRI report in plain words and helps you prepare for your doctor.</p>
+<p><a class="go" href="https://apps.apple.com/app/id6801563683">Open in the App Store</a></p>
+<p><a data-in="support.html" href="support.html">Support</a></p>
+<p><a data-in="privacy.html" href="privacy.html">Privacy policy</a></p>
+<p class="note">Oh, My Head is not a medical device. Aura is an AI and can be wrong. Developed by FNMO.AI, <a href="mailto:team@fnmo.ai">team@fnmo.ai</a></p>
+</article>
+<article data-l="ru" lang="ru">
+<h1>ИИ помощник при мигрени и головной боли</h1>
+<p class="lede">Расскажите Ауре, что болит. Она помнит ваши приступы, объясняет заключение МРТ простыми словами и помогает подготовиться к врачу.</p>
+<p><a class="go" href="https://apps.apple.com/app/id6801563683">Открыть в App Store</a></p>
+<p><a data-in="support.html" href="support.html">Поддержка</a></p>
+<p><a data-in="privacy.html" href="privacy.html">Политика конфиденциальности</a></p>
+<p class="note">Oh, My Head не является медицинским изделием. Аура это AI и может ошибаться. Разработчик FNMO.AI, <a href="mailto:team@fnmo.ai">team@fnmo.ai</a></p>
+</article>
+</main><script>const pick=()=>{const h=location.hash.slice(1);const d=document.documentElement,all=d.dataset.all.split(' '),own=(navigator.language||'en').slice(0,2),l=[h,own,'en'].find(x=>all.includes(x));
+d.dataset.lang=l;d.lang=l;document.title=d.dataset[l];
+document.querySelectorAll('nav a').forEach(a=>{const on=a.hash==='#'+l;a.className=on?'on':'';on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});
+document.querySelectorAll('a[data-in]').forEach(a=>a.href=a.dataset.in+'#'+(location.hash.slice(1)||l))};addEventListener('hashchange',()=>{pick();scrollTo(0,0)});pick()</script></body></html>
